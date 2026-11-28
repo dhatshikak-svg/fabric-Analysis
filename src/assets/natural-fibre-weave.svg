@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="70" x2="1050" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2B393"/>
+      <stop offset=".52" stop-color="#A97F5E"/>
+      <stop offset="1" stop-color="#68452F"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="176" y1="210" x2="874" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D3B7"/>
+      <stop offset=".52" stop-color="#C3A17D"/>
+      <stop offset="1" stop-color="#97704F"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="678" y1="252" x2="1028" y2="609" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F1E7" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#E0C5A7" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="902" y1="544" x2="1077" y2="738" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7C39A"/>
+      <stop offset="1" stop-color="#8B5C3C"/>
+    </linearGradient>
+    <pattern id="weave" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+      <path d="M0 5H32M0 21H32" stroke="#F3E4D1" stroke-opacity=".48" stroke-width="5"/>
+      <path d="M8 0V32M24 0V32" stroke="#79593F" stroke-opacity=".3" stroke-width="4"/>
+      <path d="M0 12H32M0 28H32" stroke="#A37A56" stroke-opacity=".26" stroke-width="2"/>
+    </pattern>
+    <filter id="shadow" x="85" y="115" width="1025" height="735" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="swatch">
+      <rect x="126" y="190" width="740" height="540" rx="34" transform="rotate(-7 126 190)"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#background)"/>
+  <circle cx="1020" cy="145" r="205" fill="#E8D2B6" fill-opacity=".12"/>
+  <circle cx="128" cy="812" r="300" fill="#35251C" fill-opacity=".12"/>
+  <rect x="132" y="230" width="740" height="540" rx="38" transform="rotate(-7 132 230)" fill="#35251C" fill-opacity=".3" filter="url(#shadow)"/>
+  <g clip-path="url(#swatch)">
+    <rect x="75" y="120" width="900" height="700" fill="url(#cloth)"/>
+    <rect x="75" y="120" width="900" height="700" fill="url(#weave)"/>
+    <path d="M85 202C280 282 442 322 690 304C788 297 874 274 965 236V416C784 465 584 471 385 421C269 392 171 345 85 310V202Z" fill="#F5E6D3" fill-opacity=".23"/>
+    <path d="M60 614C268 514 422 494 596 536C724 567 850 645 1000 671V832H60V614Z" fill="#66452F" fill-opacity=".17"/>
+  </g>
+  <rect x="126" y="190" width="740" height="540" rx="34" transform="rotate(-7 126 190)" stroke="#F2DFCA" stroke-opacity=".72" stroke-width="3"/>
+  <path d="M302 345V301C302 286 314 274 329 274H441M614 274H726C741 274 753 286 753 301V345M753 494V538C753 553 741 565 726 565H614M441 565H329C314 565 302 553 302 538V494" stroke="#F7EBDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M900 574 1033 713" stroke="url(#handle)" stroke-width="54" stroke-linecap="round"/>
+  <path d="M900 574 1033 713" stroke="#F2DFC8" stroke-opacity=".64" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="799" cy="438" r="164" fill="#3E2C20" fill-opacity=".22"/>
+  <circle cx="786" cy="422" r="164" fill="url(#lens)" stroke="#F6EADB" stroke-width="12"/>
+  <circle cx="786" cy="422" r="137" stroke="#A77B53" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M686 432C729 392 765 392 811 432C851 466 883 462 918 429" stroke="#8A5E3E" stroke-width="13" stroke-linecap="round"/>
+  <path d="M680 465C725 425 764 428 806 465C849 503 880 497 918 462" stroke="#C39A71" stroke-width="9" stroke-linecap="round"/>
+  <path d="M693 493C736 455 770 458 809 493C845 526 878 524 906 497" stroke="#6D4931" stroke-width="7" stroke-linecap="round"/>
+  <path d="M724 359C741 344 759 340 779 341M830 343C850 350 866 364 876 383" stroke="#FFF9F2" stroke-opacity=".9" stroke-width="7" stroke-linecap="round"/>
+  <rect x="786" y="165" width="247" height="60" rx="30" fill="#4B3022" fill-opacity=".92"/>
+  <circle cx="820" cy="195" r="7" fill="#D9B18A"/>
+  <path d="M817 195H823M820 192V198" stroke="#4B3022" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="841" y="201" fill="#FFF8EF" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">AI FIBRE SCAN</text>
+</svg>

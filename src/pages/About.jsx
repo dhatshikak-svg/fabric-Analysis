@@ -1,0 +1,10 @@
+import { ArrowRight, BadgeCheck, Camera, CircleAlert } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+export default function About() {
+  return <div className="page-wrap about-page"><div className="page-intro"><div><span className="eyebrow">PROJECT / RESEARCH NOTE</span><h1>About this study</h1><p>Fabric Identification &amp; Validation Module — Banana, Hemp and Jute.</p></div><Link className="button button-primary" to="/scanner"><Camera size={16} />Open scanner</Link></div>
+    <section className="about-lead"><div><span className="eyebrow">RESEARCH POSITION</span><h2>Visible cues are evidence to examine, not proof of composition.</h2></div><p>This project explores computer-vision support for identifying selected natural textile materials from surface images. Its interface is designed to keep observation, model output and material verification distinct.</p></section>
+    <div className="about-columns"><article><Camera size={20} /><span className="eyebrow">IMAGE INPUT</span><h3>Capture consistently</h3><p>Use a live camera or upload a photograph. Both sources use the same validated image-processing and analysis endpoint.</p></article><article><BadgeCheck size={20} /><span className="eyebrow">MODEL OUTPUT</span><h3>Report only real scores</h3><p>A classification appears only when a trained model is installed. Evaluation values come from the persisted held-out test results.</p></article><article><CircleAlert size={20} /><span className="eyebrow">MATERIAL CLAIMS</span><h3>Verify independently</h3><p>Photographs cannot confirm fibre composition, hand feel, thickness, drape or chemistry. Consult traceable documentation or suitable laboratory analysis.</p></article></div>
+    <section className="about-disclaimer"><span className="eyebrow">LIMITS OF THE CURRENT IMPLEMENTATION</span><p>No verified dataset or trained model is bundled. The three-class model does not detect materials outside its selected classes; softmax confidence is not an unknown-material test. Dataset images must be evidence-backed, and every physical swatch must stay within one evaluation split.</p></section>
+  </div>;
+}
