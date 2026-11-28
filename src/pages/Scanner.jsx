@@ -54,7 +54,7 @@ export default function Scanner({ imageFile, imageUrl, result, physicalObservati
         </section>
         <aside className="scanner-aside">
           <div className="aside-card"><span className="eyebrow">CAPTURE NOTES</span><h3>Before you begin</h3><ul><li>Keep the fabric flat and inside the frame.</li><li>Use even, natural or neutral lighting.</li><li>Fill the frame with the textile surface.</li><li>Avoid deep shadows and glare.</li></ul></div>
-          <div className="model-state"><div className="model-state-top"><span className={`status-dot ${modelStatus?.ready ? 'status-ready' : ''}`} /><span>MODEL STATUS</span></div><strong>{modelStatus?.ready ? 'Classifier ready' : 'Training data required'}</strong><p>{modelStatus?.ready ? `Trained categories: ${(modelStatus.classes || []).join(', ')}. Results are limited to these classes.` : modelStatus?.message || 'Place labelled images in the banana, hemp, and jute folders, then train the model.'}</p><a href="/dashboard">Model details <ArrowRight size={14} /></a></div>
+          <div className="model-state"><div className="model-state-top"><span className={`status-dot ${modelStatus?.ready ? 'status-ready' : ''}`} /><span>MODEL STATUS</span></div><strong>{modelStatus?.ready ? 'Classifier ready' : 'Training data required'}</strong><p>{modelStatus?.ready ? `Trained categories: ${(modelStatus.classes || []).join(', ')}. Results are limited to these classes.` : modelStatus?.message || 'Place labelled images in the banana, hemp, and jute folders, then train the model.'}</p><Link to="/dashboard">Model details <ArrowRight size={14} /></Link></div>
         </aside>
       </div>
       {error && <div className="error-message analysis-error" role="alert">{error}</div>}

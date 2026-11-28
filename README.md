@@ -42,6 +42,12 @@ The app initializes `backend/fabric_lab.sqlite3` and creates local upload, repor
 
 Optional settings are in `.env.example`: `CORS_ORIGINS`, `DATABASE_URL`, `MAX_IMAGE_SIZE`, `MODEL_MIN_CONFIDENCE`, and the frontend's `VITE_API_BASE_URL`. Restart Vite after changing a `VITE_` variable. The default accepted image limit is 10 MB.
 
+## GitHub Pages deployment
+
+Pushing to `main` builds the frontend with Node.js 20 and deploys `dist/` through GitHub Actions. In the repository's **Settings → Pages**, set the source to **GitHub Actions**. The project site is served from `https://dhatshikak-svg.github.io/fabric-Analysis/`; the Vite base path, router, and generated asset URLs are configured for that subdirectory. The workflow also publishes an SPA fallback so direct links and page refreshes continue to work.
+
+GitHub Pages hosts only the static React frontend; it does not run the Python FastAPI backend. The scanner's image analysis and model status/metrics, sample saving and history, dataset management/uploads, and PDF reports require the backend to be separately hosted. For those features, set the repository Actions variable `VITE_API_BASE_URL` to the hosted API base URL ending in `/api` (for example, `https://api.example.com/api`) and configure the backend's `CORS_ORIGINS` to allow `https://dhatshikak-svg.github.io`. Without a hosted backend, the static informational pages and frontend navigation still work, but API-backed features are unavailable.
+
 ## Scanner workflow
 
 1. Open **Scanner** and allow camera access, or use the JPG/PNG upload area.
